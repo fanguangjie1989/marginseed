@@ -1,0 +1,23 @@
+{
+  "name": "marginseed-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "apps/extension",
+    "apps/web"
+  ],
+  "scripts": {
+    "test:core": "npm --workspace=@marginseed/core run test",
+    "typecheck:core": "npm --workspace=@marginseed/core run typecheck",
+    "build:core": "npm --workspace=@marginseed/core run build",
+    "dev:ext": "npm --workspace=@marginseed/extension run dev",
+    "build:ext": "npm --workspace=@marginseed/extension run build",
+    "zip:ext": "npm --workspace=@marginseed/extension run zip",
+    "typecheck:ext": "npm --workspace=@marginseed/extension run typecheck",
+    "dev:web": "npm --workspace=@marginseed/web run dev",
+    "build:web": "npm --workspace=@marginseed/web run build",
+    "typecheck:web": "npm --workspace=@marginseed/web run typecheck",
+    "build:all": "npm run build:core && npm run build:ext && npm run build:web"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+.wxt/
+.output/
+dist/
+*.log
+.DS_Store
+.env
+.env.local
